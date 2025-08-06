@@ -1,0 +1,20 @@
+# Ignore site-specific, user-generated, or large files
+/web
+/vendor
+/sites/default/files/
+sites/*/settings*.php
+sites/*/services*.yml
+
+# Ignore config and sync if not exporting it
+/config/
+# Ignore IDE/editor files
+*.swp
+*.bak
+*.tmp
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Ignore Composer lock if you want a flexible setup
+# composer.lock
